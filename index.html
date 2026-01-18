@@ -1,16 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Assignment 02</title>
-       <!-- The link for use the tailwind ... (inside the head tag) -->
-     <!-- https://tailwindcss.com/docs/installation/play-cdn -->
+    <!-- The link for use the tailwind ... (inside the head tag) -->
+    <!-- https://tailwindcss.com/docs/installation/play-cdn -->
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body>
-    
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="nav">
+      <div
+        class="nav-container flex justify-around items-center bg-[#1A0B2E] py-5"
+      >
+        <h1 class="text-4xl">Tech<span class="">Wave</span></h1>
+        <div>
+          <ol class="middle-menu flex gap-8">
+            <li>About</li>
+            <li>Episode</li>
+            <li>Host</li>
+          </ol>
+        </div>
+        <div>
+          <button class="border-2 rounded-4xl border-y-purple-700">
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- the hero section creating--first try to using tailwind...  -->
+    <div
+      class="banner bg-[url('./assets/hero-bg.png')] bg-cover bg-center h-screen"
+    >
+      <!-- <img src="./assets/hero-bg.png" alt="" class="w-full"> -->
+      <div class="flex justify-center items-center pt-36">
+        <div class="relative">
+          <img src="./assets/hero-circle.png" alt="" />
+<!-- Final golden rule (remember this)
+
+Absolute positioning centers the corner
+Translate centers the element
+---------------------------------------------------------------------------
+Why do we use position: absolute?
+Short answer:
+
+Because we want to place an element freely on top of another element, without affecting layout.
+It does 3 powerful things:
+
+Removes element from normal flow
+
+The element:
+Does NOT take space
+Does NOT push other elements
+(When an Element is absolute: it take position depend on the first parent which is relative..(first)
+)-----------------------
+Main confusion
+
+If we already use top and left, why do we also need translate?
+
+Short answer:
+
+top & left move the element’s corner,
+translate moves the element itself.
+
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+What does translate(-50%, -50%) do?
+
+-50% X → move left by half of its own width
+
+-50% Y → move up by half of its own height
+-->
+
+
+
+<!-- Conclusion: Top and left work on the CONTAINER --WIDTH AND HEIGHT...(WORK ON FORM A CORNER..(LIKE LEFT CORNER..)) 
  
-</body>
+TRANSLATE WORK ON THE ELEMENT WIDTH AND HEIGHT NOT --CONTAINER... -->
+          <img
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+            src="./assets/microphone.png"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
