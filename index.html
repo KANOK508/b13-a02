@@ -9,8 +9,15 @@
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
+  <body class="font-inter">
     <div class="nav">
       <div
         class="nav-container flex justify-around items-center bg-[#1A0B2E] py-5"
@@ -35,10 +42,10 @@
       class="banner bg-[url('./assets/hero-bg.png')] bg-cover bg-center h-screen"
     >
       <!-- <img src="./assets/hero-bg.png" alt="" class="w-full"> -->
-      <div class="flex justify-center items-center pt-36">
+      <div class="flex justify-center items-center pt-36 pb-10">
         <div class="relative">
           <img src="./assets/hero-circle.png" alt="" />
-<!-- Final golden rule (remember this)
+          <!-- Final golden rule (remember this)
 
 Absolute positioning centers the corner
 Translate centers the element
@@ -75,9 +82,7 @@ What does translate(-50%, -50%) do?
 -50% Y → move up by half of its own height
 -->
 
-
-
-<!-- Conclusion: Top and left work on the CONTAINER --WIDTH AND HEIGHT...(WORK ON FORM A CORNER..(LIKE LEFT CORNER..)) 
+          <!-- Conclusion: Top and left work on the CONTAINER --WIDTH AND HEIGHT...(WORK ON FORM A CORNER..(LIKE LEFT CORNER..)) 
  
 TRANSLATE WORK ON THE ELEMENT WIDTH AND HEIGHT NOT --CONTAINER... -->
           <img
@@ -86,6 +91,173 @@ TRANSLATE WORK ON THE ELEMENT WIDTH AND HEIGHT NOT --CONTAINER... -->
             alt=""
           />
         </div>
+      </div>
+
+      <div
+        class="banner-description-01 mb-28 text-white flex flex-col justify-center items-center"
+      >
+        <!-- here, justify content--center my content vertically and items-center center my content horizontally...  -->
+        <h1 class="text-5xl font-bold pb-2">TechWave</h1>
+        <p class="pb-6">
+          Your daily dose of tech insights, productivity hacks, and personal
+          growth
+        </p>
+        <div class="buttons flex gap-2">
+          <!-- without flex gap property is not work so i have to use flex... 
+            -->
+          <button class="border-2 rounded-3xl bg-amber-300 px-5 py-2">
+            Listen on Spotify
+          </button>
+          <button
+            class="border-2 border-green-500 rounded-3xl bg-transparent px-5 py-2 flex items-center gap-2"
+          >
+            <img src="./assets/message.png" alt="" class="w-4 h-4" />
+            <span>Subscribe</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="banner-description-02 text-white flex justify-center bg-[#1A0B2E] py-20"
+    >
+      <div class="w-full px-6 text-center">
+        <h1 class="text-5xl font-bold pb-4">About the Podcast</h1>
+
+        <p class="pb-3">
+          TechWave is your go-to podcast for staying ahead in the fast-paced
+          world of technology.<br />
+          We break down complex topics into digestible insights, explore
+          productivity strategies that actually work, and share stories of
+          personal growth from industry leaders.
+        </p>
+
+        <p class="pb-20">
+          Join thousands of young professionals and tech enthusiasts who start
+          their day with TechWave.
+        </p>
+      </div>
+    </div>
+
+    <!-- -------------------------------------------------------------------------------------- -->
+
+    <div
+      class="numbers flex justify-between items-center bg-[#1A0B2E] px-10 pb-32"
+    >
+      <div>
+        <h1 class="text-[#00FF88] text-5xl">150K+</h1>
+        <p class="text-white/80">Monthly Listeners</p>
+      </div>
+      <div>
+        <h1 class="text-[#00FF88] text-5xl">200+</h1>
+        <p class="text-white/80">Episodes Published</p>
+      </div>
+      <div>
+        <h1 class="text-[#00FF88] text-5xl">4.9★</h1>
+        <p class="text-white/80">Average Rating</p>
+      </div>
+      <div>
+        <h1 class="text-[#00FF88] text-5xl">50+</h1>
+        <p class="text-white/80">Industry Experts</p>
+      </div>
+    </div>
+    <!-- the Grid section -->
+    <div class="why bg-[#230E3D] ">
+      <h1 class="pt-32 pb-10 text-5xl font-bold text-white flex justify-center items-center">Why Choose TechWave</h1>
+     <div class="grid-container px-48 pb-32">
+       <div class="grid grid-cols-3  gap-6">
+        <!-- Premium Audio Quality -->
+        <div class="bg-purple-900 rounded-2xl p-6 row-span-2">
+               <img src="./assets/headphone.png" alt="" class="pb-4">
+          <h3 class="text-white font-semibold pb-4">Premium Audio Quality</h3>
+          <p class="text-white/70 text-sm leading-6">
+         Experience crystal-clear sound with professional-grade recording equipment and expert audio engineering. Every episode is mastered for optimal listening across all devices and platforms.
+          </p>
+        </div>
+
+        <!-- Mobile Friendly -->
+        <div class="bg-purple-900 rounded-2xl p-6 col-span-2">
+           <img src="./assets/device.png" alt="" class="pb-4">
+          <h3 class="text-white font-semibold mb-2">Mobile Friendly</h3>
+          <p class="text-white/70 text-sm leading-6">
+        Listen on the go with seamless mobile experience and offline downloads.
+          </p>
+        </div>
+
+        <!-- Global Community -->
+        <div class="bg-purple-900 rounded-2xl p-6 col-span-2">
+      <img src="./assets/location.png" alt="" class="pb-4">
+          <h3 class="text-white font-semibold mb-2">Global Community</h3>
+          <p class="text-white/70 text-sm leading-6">
+       Connect with tech enthusiasts from over 120 countries worldwide.
+          </p>
+        </div>
+
+        <!-- Exclusive Interviews -->
+        <div class="bg-purple-900 rounded-2xl p-6 col-span-2">
+
+          <h3 class="text-white font-semibold mb-2">Exclusive Interviews</h3>
+           <img src="./assets/location.png" alt="" class="pb-4">
+          <p class="text-white/70 text-sm leading-6">
+         Get unprecedented access to industry titans, startup founders, and tech visionaries. Our host secures exclusive conversations you won't find anywhere else, diving deep into their journeys, failures, and success strategies.
+          </p>
+        </div>
+
+        <!-- Rich Resources -->
+        <div class="bg-purple-900 rounded-2xl p-6 col-span-1">
+           <img src="./assets/resource.png" alt="" class="pb-4">
+          <h3 class="text-white font-semibold mb-2">Rich Resources</h3>
+          <p class="text-white/70 text-sm leading-6">
+      Access show notes, transcripts, and additional learning materials for every episode
+          </p>
+        </div>
+      </div>
+     </div>
+    </div>
+
+    <div class="feature-meet">
+      <div class="feature-meet-container bg-[#1A0B2E] pl-48 pr-48">
+        <div class="text-white text-5xl font-bold pt-32 pb-10 flex justify-center items-center ">Featured Episode
+        </div>
+        <div class="cards  flex justify-between items-center  gap-8">
+          <div class="card">
+            <iframe width="460" height="315" src="https://www.youtube.com/embed/xb-fcoMMiTM?si=hg6Cuf9P3aW6sUAO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3 class="pt-6 px-6 pb-3.5  text-2xl font-bold text-white">The Future of AI in Everyday Life</h3>
+            <p class="text-white/60 px-6 leading-6 pb-3">Exploring how artificial intelligence is transforming our daily routines and what to expect in the next decade.</p>
+            <div class="time flex pl-6"><img src="./assets/clock.png" alt=""> <P> 42 min</p></div>
+          </div>
+          <div class="card">
+            <iframe width="460" height="315" src="https://www.youtube.com/embed/S4Ubc3w_pMg?si=APdc69rIBxjB31Cu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3 class="pt-6 text-2xl font-bold">Building Better Habits for Remote Work</h3>
+            <p>Practical strategies for staying productive and maintaining work-life balance in a remote environment.</p>
+            <p>35 min </p>
+          </div>
+          <div class="card">
+            <iframe width="460" height="315" src="https://www.youtube.com/embed/svqu6FDiMAs?si=iVPfs3dphao1LIVf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3 class="pt-6 text-2xl font-bold">Career Growth in Tech: A Roadmap</h3>
+            <p>Expert advice on navigating your tech career from junior developer to senior leadership roles.</p>
+            <p>51 min</p>
+          </div>
+        </div>
+
+        <!-- ------------------------------------------------------ -->
+         <div class="meet-container pt-32 pb-32">
+           <div class="font-bold text-5xl flex justify-center items-center text-white pb-10 ">Meet the Host</div>
+           <div class="person bg-[#533C72]/40 px-10 py-10 flex ">
+            <div class="image py-2.5 pr-7"> <img src="./assets/host.png" alt=""></div>
+            <div class="des-and-link">
+              <h1 class="text-white text-4xl font-bold pb-4">Alex Kumar</h1>
+              <p class="leading-6 text-white/60 pb-4">Tech entrepreneur, productivity expert, and lifelong learner. Alex has been in the tech industry for over 10 years, working with startups and Fortune 500 companies. Through TechWave, Alex shares insights from industry leaders and practical advice for anyone looking to grow in tech.</p>
+              <div class="social  flex justify-items-start gap-2.5">
+                  <div><img src="./assets/linkedin.png" alt=""></div>
+                  <div><img src="./assets/instagram.png" alt=""></div>
+                  <div><img src="./assets/twitter.png" alt=""></div>
+                  <div><img src="./assets/youtube.png" alt=""></div>
+              </div>
+            </div>
+           </div>
+
+         </div>
       </div>
     </div>
   </body>
