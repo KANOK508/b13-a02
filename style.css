@@ -9,3 +9,18 @@
   font-weight: normal;
   font-style: normal;
 }
+/* this is for the challenge part animation --i add an animation on the new --button... a spin animation... infinite time..
+
+run the animation.. */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 8s linear infinite;
+}
